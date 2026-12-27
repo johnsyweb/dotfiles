@@ -198,10 +198,6 @@
 	path = .vim/bundle/elm
 	url = https://github.com/lambdatoast/elm.vim
 	ignore = untracked
-[submodule ".emacs.d"]
-	path = .emacs.d
-	url = https://github.com/syl20bnr/spacemacs.git
-	ignore = untracked
 [submodule ".tmux/plugins/tpm"]
 	path = .tmux/plugins/tpm
 	url = https://github.com/tmux-plugins/tpm
