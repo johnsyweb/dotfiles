@@ -8,11 +8,9 @@ plugins=(
     docker
     fzf
     gh
-    kube-ps1
     kubectl
     macos
     mise
-    vscode
 )
 
 fpath=(${HOME}/.zfunc $fpath)
