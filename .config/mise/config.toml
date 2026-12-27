@@ -131,7 +131,6 @@ environment = { OLLAMA_FLASH_ATTENTION = "1", OLLAMA_KV_CACHE_TYPE = "q8_0" }
 "~/.config/git/ignore" = { source = "~/src/dotfiles/git-global-ignore" }
 "~/.gemrc" = {}
 "~/.gitconfig" = {}
-"~/.signature" = {}
 "~/.tmux.conf" = {}
 "~/.vim" = {}
 "~/.vimrc" = {}
@@ -151,6 +150,7 @@ environment = { OLLAMA_FLASH_ATTENTION = "1", OLLAMA_KV_CACHE_TYPE = "q8_0" }
 "~/.rubocop.yml" = { mode = "absent" }
 "~/.run_tags.yml" = { mode = "absent" }
 "~/.screenrc" = { mode = "absent" }
+"~/.signature" = { mode = "absent" }
 "~/.spacemacs" = { mode = "absent" }
 "~/.tmux" = { mode = "absent" }
 "~/.tmux-powerlinerc" = { mode = "absent" }
