@@ -127,7 +127,6 @@ restart = "always"
 environment = { OLLAMA_FLASH_ATTENTION = "1", OLLAMA_KV_CACHE_TYPE = "q8_0" }
 
 [dotfiles]
-"~/.aliases" = {}
 "~/.config/git/ignore" = { source = "~/src/dotfiles/git-global-ignore" }
 "~/.gemrc" = {}
 "~/.gitconfig" = {}
@@ -137,6 +136,7 @@ environment = { OLLAMA_FLASH_ATTENTION = "1", OLLAMA_KV_CACHE_TYPE = "q8_0" }
 "~/.zshenv" = {}
 "~/.zshrc" = {}
 
+"~/.aliases" = { mode = "absent" }
 "~/.autotest" = { mode = "absent" }
 "~/.Brewfile" = { mode = "absent" }
 "~/.ctags" = { mode = "absent" }

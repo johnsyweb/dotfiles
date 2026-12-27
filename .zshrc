@@ -19,7 +19,8 @@ fpath=(${HOME}/.zfunc $fpath)
 
 ZSH=${HOME}/.oh-my-zsh
 source ${ZSH}/oh-my-zsh.sh
-source ${HOME}/.aliases
+
+alias ls='ls -aFGl'
 
 setopt nobeep
 setopt   braceccl
