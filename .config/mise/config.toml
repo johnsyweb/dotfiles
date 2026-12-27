@@ -121,6 +121,12 @@ root = "~/src/dotfiles"
 "~/.local/share/vim/site/pack/plugins/start/vim-surround" = { url = "https://github.com/tpope/vim-surround.git" }
 "~/.local/share/vim/site/pack/plugins/start/vim-tmux" = { url = "https://github.com/tmux-plugins/vim-tmux.git" }
 
+[bootstrap.services.ollama]
+scope = "user"
+command = "/opt/homebrew/opt/ollama/bin/ollama serve"
+restart = "always"
+environment = { OLLAMA_FLASH_ATTENTION = "1", OLLAMA_KV_CACHE_TYPE = "q8_0" }
+
 [dotfiles]
 "~/.aliases" = {}
 "~/.config/git/ignore" = { source = "~/src/dotfiles/git-global-ignore" }
