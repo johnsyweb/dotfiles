@@ -45,6 +45,7 @@ root = "~/src/dotfiles"
 [dotfiles]
 "~/.aliases" = {}
 "~/.Brewfile" = {}
+"~/.config/git/ignore" = { source = "~/src/dotfiles/git-global-ignore" }
 "~/.gemrc" = {}
 "~/.gitconfig" = {}
 "~/.htoprc" = {}

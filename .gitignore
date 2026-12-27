@@ -1,5 +1,4 @@
 /.config/mise/*.local.toml
-/.gitconfig
 /.muttrc-alias
 /.vim/.*
 /.vim/spell/*.add.spl
