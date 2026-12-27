@@ -1,15 +1,93 @@
 [tools]
 aube = "latest"
+bat = "latest"
+gh = "latest"
+helix = "latest"
+jc = "latest"
+jj = "latest"
+jq = "latest"
+minikube = "latest"
 node = "latest"
+pandoc = "latest"
+rclone = "latest"
 ruby = "4"
+shellcheck = "latest"
+tmux = "latest"
 usage = "latest"
 watchexec = "latest"
+yq = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
 
 [settings.dotfiles]
 root = "~/src/dotfiles"
+
+[bootstrap.packages]
+"brew:fish" = "latest"
+"brew:git" = "latest"
+"brew:git-secrets" = "latest"
+"brew:gnu-sed" = "latest"
+"brew:gpsbabel" = "latest"
+"brew:imagemagick" = "latest"
+"brew:ispell" = "latest"
+"brew:lesspipe" = "latest"
+"brew:libyaml" = "latest"
+"brew:lilypond" = "latest"
+"brew:mas" = "latest"
+"brew:mise" = "latest"
+"brew:moreutils" = "latest"
+"brew:mtr" = "latest"
+"brew:nmap" = "latest"
+"brew:ollama" = "latest"
+"brew:poppler" = "latest"
+"brew:potrace" = "latest"
+"brew:pv" = "latest"
+"brew:speedtest-cli" = "latest"
+"brew:the_platinum_searcher" = "latest"
+"brew:w3m" = "latest"
+"brew:watch" = "latest"
+"brew:wget" = "latest"
+"brew:zsh-patina" = "latest"
+"brew-cask:1password" = "latest"
+"brew-cask:choosy" = "latest"
+"brew-cask:cursor" = "latest"
+"brew-cask:docker-desktop" = "latest"
+"brew-cask:domzilla-caffeine" = "latest"
+"brew-cask:firefox" = "latest"
+"brew-cask:font-atkinson-hyperlegible" = "latest"
+"brew-cask:font-atkinson-hyperlegible-mono" = "latest"
+"brew-cask:font-google-sans-code" = "latest"
+"brew-cask:font-open-sans" = "latest"
+"brew-cask:font-source-code-pro-for-powerline" = "latest"
+"brew-cask:gcloud-cli" = "latest"
+"brew-cask:google-chrome" = "latest"
+"brew-cask:handbrake-app" = "latest"
+"brew-cask:imageoptim" = "latest"
+"brew-cask:latexit" = "latest"
+"brew-cask:microsoft-teams" = "latest"
+"brew-cask:netnewswire" = "latest"
+"brew-cask:nordvpn" = "latest"
+"brew-cask:obsidian" = "latest"
+"brew-cask:orion" = "latest"
+"brew-cask:raycast" = "latest"
+"brew-cask:shortcat" = "latest"
+"brew-cask:signal" = "latest"
+"brew-cask:slack" = "latest"
+"brew-cask:visual-studio-code" = "latest"
+"brew-cask:vlc" = "latest"
+"mas:1569813296" = "latest"                               # 1Password for Safari
+"mas:1432731683" = "latest"                               # Adblock Plus
+"mas:603117688" = "latest"                                # CCMenu
+"mas:682658836" = "latest"                                # GarageBand
+"mas:408981434" = "latest"                                # iMovie
+"mas:409183694" = "latest"                                # Keynote
+"mas:540348655" = "latest"                                # Monosnap
+"mas:409203825" = "latest"                                # Numbers
+"mas:6720708363" = "latest"                               # Obsidian Web Clipper
+"mas:361309726" = "latest"                                # Pages
+"mas:6738342400" = "latest"                               # Tampermonkey
+"mas:1463298887" = "latest"                               # Userscripts
 
 [bootstrap.repos]
 "~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git" }
@@ -42,9 +120,14 @@ root = "~/src/dotfiles"
 "~/.local/share/vim/site/pack/plugins/start/vim-surround" = { url = "https://github.com/tpope/vim-surround.git" }
 "~/.local/share/vim/site/pack/plugins/start/vim-tmux" = { url = "https://github.com/tmux-plugins/vim-tmux.git" }
 
+[bootstrap.services.ollama]
+scope = "user"
+command = "/opt/homebrew/opt/ollama/bin/ollama serve"
+restart = "always"
+environment = { OLLAMA_FLASH_ATTENTION = "1", OLLAMA_KV_CACHE_TYPE = "q8_0" }
+
 [dotfiles]
 "~/.aliases" = {}
-"~/.Brewfile" = {}
 "~/.config/git/ignore" = { source = "~/src/dotfiles/git-global-ignore" }
 "~/.gemrc" = {}
 "~/.gitconfig" = {}
@@ -62,6 +145,7 @@ root = "~/src/dotfiles"
 "~/.zshrc" = {}
 
 "~/.autotest" = { mode = "absent" }
+"~/.Brewfile" = { mode = "absent" }
 "~/.ctags" = { mode = "absent" }
 "~/.emacs.d" = { mode = "absent" }
 "~/.gvimrc" = { mode = "absent" }
