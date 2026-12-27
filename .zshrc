@@ -58,6 +58,4 @@ update_aws_window() {
 autoload -Uz add-zsh-hook
 add-zsh-hook precmd update_aws_window
 
-autoload -Uz compinit
-compinit
 eval "$(/opt/homebrew/bin/zsh-patina activate)"
