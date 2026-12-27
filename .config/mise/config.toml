@@ -14,6 +14,33 @@ root = "~/src/dotfiles"
 [bootstrap.repos]
 "~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git" }
 "~/.oh-my-zsh/custom/plugins/color-ssh" = { url = "https://github.com/johnsyweb/color-ssh.git" }
+"~/.local/share/vim/site/pack/plugins/start/bufexplorer" = { url = "https://github.com/jlanzarotta/bufexplorer.git" }
+"~/.local/share/vim/site/pack/plugins/start/csv.vim" = { url = "https://github.com/chrisbra/csv.vim.git" }
+"~/.local/share/vim/site/pack/plugins/start/ctrlp.vim" = { url = "https://github.com/ctrlpvim/ctrlp.vim.git" }
+"~/.local/share/vim/site/pack/plugins/start/file-line" = { url = "https://github.com/bogado/file-line.git" }
+"~/.local/share/vim/site/pack/plugins/start/golden-ratio" = { url = "https://github.com/roman/golden-ratio.git" }
+"~/.local/share/vim/site/pack/plugins/start/nerdcommenter" = { url = "https://github.com/preservim/nerdcommenter.git" }
+"~/.local/share/vim/site/pack/plugins/start/nerdtree" = { url = "https://github.com/preservim/nerdtree.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-abolish" = { url = "https://github.com/tpope/vim-abolish.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-airline" = { url = "https://github.com/vim-airline/vim-airline.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-bundler" = { url = "https://github.com/tpope/vim-bundler.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-dispatch" = { url = "https://github.com/tpope/vim-dispatch.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-elixir" = { url = "https://github.com/elixir-editors/vim-elixir.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-endwise" = { url = "https://github.com/tpope/vim-endwise.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-eunuch" = { url = "https://github.com/tpope/vim-eunuch.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-fugitive" = { url = "https://github.com/tpope/vim-fugitive.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-gnupg" = { url = "https://github.com/jamessan/vim-gnupg.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-markdown" = { url = "https://github.com/tpope/vim-markdown.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-python-pep8-indent" = { url = "https://github.com/Vimjas/vim-python-pep8-indent.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-ragtag" = { url = "https://github.com/tpope/vim-ragtag.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-rails" = { url = "https://github.com/tpope/vim-rails.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-rake" = { url = "https://github.com/tpope/vim-rake.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-repeat" = { url = "https://github.com/tpope/vim-repeat.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-rspec" = { url = "https://github.com/thoughtbot/vim-rspec.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-sensible" = { url = "https://github.com/tpope/vim-sensible.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-speeddating" = { url = "https://github.com/tpope/vim-speeddating.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-surround" = { url = "https://github.com/tpope/vim-surround.git" }
+"~/.local/share/vim/site/pack/plugins/start/vim-tmux" = { url = "https://github.com/tmux-plugins/vim-tmux.git" }
 
 [dotfiles]
 "~/.aliases" = {}
@@ -48,4 +75,4 @@ root = "~/src/dotfiles"
 "~/.zshenv.darwin16" = { mode = "absent" }
 
 [bootstrap.hooks]
-post-dotfiles = "vim -es -u ~/.vimrc -c Helptags -c q"
+post-dotfiles = "vim -es -u ~/.vimrc -c packloadall -c 'helptags ALL' -c q"
