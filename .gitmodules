@@ -194,6 +194,3 @@
 	path = .vim/bundle/elm
 	url = https://github.com/lambdatoast/elm.vim
 	ignore = untracked
-[submodule ".tmux/plugins/tpm"]
-	path = .tmux/plugins/tpm
-	url = https://github.com/tmux-plugins/tpm
