@@ -1,7 +1,7 @@
 "        File: .vimrc [Vim resource script]
 " Description: Settings, commands and mappings for Vim
 "  Maintainer: Pete Johns <paj-vim@johnsy.com>
-"         URL: http://github.com/johnsyweb/dotfiles/blob/main/.vimrc
+"         URL: https://github.com/johnsyweb/dotfiles/blob/main/.vimrc
 
 """" Some Mac terminals send DEL for backspace:
 if has('multi_byte')

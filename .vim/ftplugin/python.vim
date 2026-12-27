@@ -79,7 +79,7 @@ function! GetLastClass(line_number)
 endfunction
 
 function! GetLastClassWrapper()
-"My answer to http://groups.google.com/group/vim_use/browse_thread/thread/a7f50c597223e4ef
+"My answer to https://groups.google.com/g/vim_use/c/p_UMWXIj5O8
     let l:retval = 'No class:'
     let l:last_class = GetLastClass('.')
     if strlen(l:last_class)
