@@ -11,6 +11,10 @@ idiomatic_version_file_enable_tools = ["node"]
 [settings.dotfiles]
 root = "~/src/dotfiles"
 
+[bootstrap.repos]
+"~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git" }
+"~/.oh-my-zsh/custom/plugins/color-ssh" = { url = "https://github.com/johnsyweb/color-ssh.git" }
+
 [dotfiles]
 "~/.aliases" = {}
 "~/.Brewfile" = {}
@@ -19,7 +23,6 @@ root = "~/src/dotfiles"
 "~/.htoprc" = {}
 "~/.inputrc" = {}
 "~/.irbrc" = {}
-"~/.oh-my-zsh" = {}
 "~/.pylintrc" = {}
 "~/.rspec" = {}
 "~/.rubocop.yml" = {}

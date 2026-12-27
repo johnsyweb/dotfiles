@@ -122,10 +122,6 @@
 	path = .vim/bundle/vim-eunuch
 	url = git@github.com:tpope/vim-eunuch.git
 	ignore = untracked
-[submodule ".oh-my-zsh"]
-	path = .oh-my-zsh
-	url = git@github.com:robbyrussell/oh-my-zsh.git
-	ignore = untracked
 [submodule ".vim/bundle/a.vim"]
 	path = .vim/bundle/a.vim
 	url = git@github.com:vim-scripts/a.vim.git
