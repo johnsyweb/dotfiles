@@ -1,4 +1,4 @@
-/.config
+/.config/mise/*.local.toml
 /.gitconfig
 /.muttrc-alias
 /.vim/.*
