@@ -1,42 +1,9 @@
 "        File: .vimrc [Vim resource script]
 " Description: Settings, commands and mappings for Vim
 "  Maintainer: Pete Johns <paj-vim@johnsy.com>
-"         URL: http://github.com/johnsyweb/dotfiles/blob/master/.vimrc
+"         URL: https://github.com/johnsyweb/dotfiles/blob/main/.vimrc
 
-"""" I'm having some terminal problems under Solaris.
-"""" These mappings help:
-map <Esc>[1~   <Home>
-map <Esc>[2~   <Insert>
-map <Esc>[3~   <Delete>
-map <Esc>[4~   <End>
-map <Esc>[5~   <PageUp>
-map <Esc>[6~   <PageDown>
-map <Esc>[A    <Up>
-map <Esc>[B    <Down>
-map <Esc>[C    <Right>
-map <Esc>[D    <Left>
-map <Esc>[11~  <F1>
-map <Esc>[12~  <F2>
-map <Esc>[13~  <F3>
-map <Esc>[14~  <F4>
-map <Esc>[15~  <F5>
-map <Esc>[17~  <F6>
-map <Esc>[18~  <F7>
-map <Esc>[19~  <F8>
-map <Esc>[20~  <F9>
-map <Esc>[21~  <F10>
-"" F11 and F12 are the same as S-F1 and S-F2, respectively
-map <Esc>[23~  <S-F1>
-map <Esc>[24~  <S-F2>
-map <Esc>[25~  <S-F3>
-map <Esc>[26~  <S-F4>
-map <Esc>[28~  <S-F5>
-map <Esc>[29~  <S-F6>
-map <Esc>[31~  <S-F7>
-map <Esc>[32~  <S-F8>
-map <Esc>[33~  <S-F9>
-map <Esc>[34~  <S-F10>
-"""" And sometimes on my Mac, too...
+"""" Some Mac terminals send DEL for backspace:
 if has('multi_byte')
     try
         imap       <BS>
@@ -68,9 +35,6 @@ set   diffopt+=iwhite
 set   display=uhex
 set   equalalways
 set   expandtab
-if executable('ack')
-    set grepprg=ack
-endif
 set   helpheight=15
 set   history=10000
 set   hls
@@ -111,7 +75,6 @@ if exists('fugitive#statusline')
     set statusline+=\ %{fugitive#statusline()}
 endif
 set   statusline+=\ %r%=%b\ 0x%B\ \ %l,%c%V\ %P
-set   tags+=$WKSPACE/tags,$WKSPACE/src/tags
 set   titlestring=%t%(\ %M%)%(\ (%{expand(\"%:~:.:h\")})%)%(\ %a%)
 set   viminfo='8,f1,"8,n${HOME}/.viminfo
 set   virtualedit=block
@@ -132,9 +95,6 @@ if (&t_Co > 1)
     syntax on
 endif
 
-if ($OS =~"Windows")
-    let g:netrw_scp_cmd="\"c:\\Program Files\\PuTTY\\pscp.exe\" -q"
-endif
 let g:netrw_browsex_viewer='open'
 
 nnoremap <Leader>/ :<C-U>nohlsearch<CR>

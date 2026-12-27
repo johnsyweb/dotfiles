@@ -1,28 +1,52 @@
 Pete's Dotfiles
 ===============
 
-This is just a selection of my dotfiles. You may find some of them useful but mostly they are here for me.
+My macOS shell, editor and Git configuration, deployed with
+[mise](https://mise.jdx.dev/).
 
-Setting up
-----------
+This is just a selection of my dotfiles. You may find some of them useful but
+mostly they are here for me. One command turns a new Mac into a familiar one:
+it installs the tools and apps I use and links these files into `~`.
 
-[mise](https://mise.jdx.dev/) deploys everything. Its global configuration
-lives in [`.config/mise/config.toml`](.config/mise/config.toml), which declares
-the tools and
-[packages](https://mise.jdx.dev/bootstrap/packages/index.html) (Homebrew
-formulae, casks and Mac App Store apps) to install, and the
-[dotfiles](https://mise.jdx.dev/dotfiles.html) to link into `~`.
+Getting started
+---------------
 
-On a new machine, [install mise](https://mise.jdx.dev/installing-mise.html),
-then clone this repository to `~/src/dotfiles`, link `~/.config/mise` to it and
-apply everything in one step:
+[Install mise](https://mise.jdx.dev/installing-mise.html), then clone this
+repository to `~/src/dotfiles`, link `~/.config/mise` to it and apply
+everything in one step:
 
 ```sh
 mise bootstrap --from https://github.com/johnsyweb/dotfiles.git \
   --from-dir ~/src/dotfiles --config-dir .config/mise
 ```
 
-To pull new commits and apply them later:
+Help
+----
+
+Raise an [issue](https://github.com/johnsyweb/dotfiles/issues) or
+[get in touch](https://www.johnsy.com/contact/).
+
+Maintainers
+-----------
+
+[Pete Johns](https://www.johnsy.com/) ([@johnsyweb](https://github.com/johnsyweb)).
+
+Development status
+------------------
+
+Maintained: I use these every day and change them as my tools change.
+
+Local development
+-----------------
+
+mise's global configuration lives in
+[`.config/mise/config.toml`](.config/mise/config.toml), which declares the
+tools and [packages](https://mise.jdx.dev/bootstrap/packages/index.html)
+(Homebrew formulae, casks and Mac App Store apps) to install, the repositories
+to clone (oh-my-zsh and Vim plug-ins) and the
+[dotfiles](https://mise.jdx.dev/dotfiles.html) to link into `~`.
+
+To pull new commits and apply them:
 
 ```sh
 mise bootstrap --update
@@ -35,18 +59,17 @@ which Git ignores. Likewise, each machine's Git identity, signing key and
 credential helpers belong in `~/.gitconfig.local`, which
 [`.gitconfig`](.gitconfig) includes.
 
+Contributing
+------------
+
+Commit messages follow [Conventional
+Commits](https://www.conventionalcommits.org/en/v1.0.0/) and every commit is
+signed.
+
 License
 -------
 
-Pete's Dotfiles by [Pete Johns](http://johnsy.com/) is licensed under a
-[Creative Commons Attribution-ShareAlike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0/deed.en_US).
-Based on a work at https://github.com/johnsyweb/dotfiles.
-
-Thanks
-------
-
-If you find this stuff useful, please follow this repository on
-[GitHub](https://github.com/johnsyweb/dotfiles). If you have something to say,
-you can contact [johnsyweb](http://johnsy.com/about/) on
-[Twitter](http://twitter.com/johnsyweb/) and
-[GitHub](https://github.com/johnsyweb/).
+Pete's Dotfiles by [Pete Johns](https://www.johnsy.com/) is licensed under a
+[Creative Commons Attribution-ShareAlike 4.0 International
+License](https://creativecommons.org/licenses/by-sa/4.0/). See
+[`LICENSE`](LICENSE) for the full text.

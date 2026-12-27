@@ -1,5 +1,7 @@
 COMPLETION_WAITING_DOTS="true"
 DISABLE_MAGIC_FUNCTIONS=true
+# mise bootstrap --update keeps ~/.oh-my-zsh current.
+zstyle ':omz:update' mode disabled
 
 plugins=(
     brew
@@ -8,18 +10,17 @@ plugins=(
     docker
     fzf
     gh
-    kube-ps1
     kubectl
     macos
     mise
-    vscode
 )
 
 fpath=(${HOME}/.zfunc $fpath)
 
 ZSH=${HOME}/.oh-my-zsh
 source ${ZSH}/oh-my-zsh.sh
-source ${HOME}/.aliases
+
+alias ls='ls -aFGl'
 
 setopt nobeep
 setopt   braceccl
@@ -49,6 +50,14 @@ autoload -U promptinit
 promptinit
 prompt clint
 
-autoload -Uz compinit
-compinit
+# clint renders $WINDOW only when the prompt is set up, so rebuild it on change.
+update_aws_window() {
+    local window="${AWS_PROFILE:+${AWS_PROFILE} [${AWS_REGION:-${AWS_DEFAULT_REGION:-No region}}]}"
+    [[ "${window}" == "${WINDOW}" ]] && return
+    WINDOW="${window}"
+    prompt clint
+}
+autoload -Uz add-zsh-hook
+add-zsh-hook precmd update_aws_window
+
 eval "$(/opt/homebrew/bin/zsh-patina activate)"

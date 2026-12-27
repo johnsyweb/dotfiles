@@ -127,30 +127,30 @@ restart = "always"
 environment = { OLLAMA_FLASH_ATTENTION = "1", OLLAMA_KV_CACHE_TYPE = "q8_0" }
 
 [dotfiles]
-"~/.aliases" = {}
 "~/.config/git/ignore" = { source = "~/src/dotfiles/git-global-ignore" }
 "~/.gemrc" = {}
 "~/.gitconfig" = {}
-"~/.htoprc" = {}
-"~/.inputrc" = {}
-"~/.irbrc" = {}
-"~/.pylintrc" = {}
-"~/.rspec" = {}
-"~/.rubocop.yml" = {}
-"~/.signature" = {}
 "~/.tmux.conf" = {}
 "~/.vim" = {}
 "~/.vimrc" = {}
 "~/.zshenv" = {}
 "~/.zshrc" = {}
 
+"~/.aliases" = { mode = "absent" }
 "~/.autotest" = { mode = "absent" }
 "~/.Brewfile" = { mode = "absent" }
 "~/.ctags" = { mode = "absent" }
 "~/.emacs.d" = { mode = "absent" }
 "~/.gvimrc" = { mode = "absent" }
+"~/.htoprc" = { mode = "absent" }
+"~/.inputrc" = { mode = "absent" }
+"~/.irbrc" = { mode = "absent" }
+"~/.pylintrc" = { mode = "absent" }
+"~/.rspec" = { mode = "absent" }
+"~/.rubocop.yml" = { mode = "absent" }
 "~/.run_tags.yml" = { mode = "absent" }
 "~/.screenrc" = { mode = "absent" }
+"~/.signature" = { mode = "absent" }
 "~/.spacemacs" = { mode = "absent" }
 "~/.tmux" = { mode = "absent" }
 "~/.tmux-powerlinerc" = { mode = "absent" }
