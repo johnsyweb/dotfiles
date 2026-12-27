@@ -1,7 +1,3 @@
 /.config/mise/*.local.toml
-/.muttrc-alias
 /.vim/.*
 /.vim/spell/*.add.spl
-/.zcompdump*
-/Gemfile.lock
-/doc/tags
