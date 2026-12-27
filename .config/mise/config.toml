@@ -131,7 +131,6 @@ environment = { OLLAMA_FLASH_ATTENTION = "1", OLLAMA_KV_CACHE_TYPE = "q8_0" }
 "~/.config/git/ignore" = { source = "~/src/dotfiles/git-global-ignore" }
 "~/.gemrc" = {}
 "~/.gitconfig" = {}
-"~/.pylintrc" = {}
 "~/.rspec" = {}
 "~/.rubocop.yml" = {}
 "~/.signature" = {}
@@ -149,6 +148,7 @@ environment = { OLLAMA_FLASH_ATTENTION = "1", OLLAMA_KV_CACHE_TYPE = "q8_0" }
 "~/.htoprc" = { mode = "absent" }
 "~/.inputrc" = { mode = "absent" }
 "~/.irbrc" = { mode = "absent" }
+"~/.pylintrc" = { mode = "absent" }
 "~/.run_tags.yml" = { mode = "absent" }
 "~/.screenrc" = { mode = "absent" }
 "~/.spacemacs" = { mode = "absent" }
