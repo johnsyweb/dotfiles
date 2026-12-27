@@ -11,6 +11,85 @@ idiomatic_version_file_enable_tools = ["node"]
 [settings.dotfiles]
 root = "~/src/dotfiles"
 
+[bootstrap.packages]
+"brew:bat" = "latest"
+"brew:fish" = "latest"
+"brew:gh" = "latest"
+"brew:git" = "latest"
+"brew:git-secrets" = "latest"
+"brew:gnu-sed" = "latest"
+"brew:gpsbabel" = "latest"
+"brew:handbrake" = "latest"
+"brew:helix" = "latest"
+"brew:imagemagick" = "latest"
+"brew:ispell" = "latest"
+"brew:jc" = "latest"
+"brew:jj" = "latest"
+"brew:jq" = "latest"
+"brew:lesspipe" = "latest"
+"brew:libyaml" = "latest"
+"brew:lilypond" = "latest"
+"brew:mas" = "latest"
+"brew:minikube" = "latest"
+"brew:mise" = "latest"
+"brew:moreutils" = "latest"
+"brew:mtr" = "latest"
+"brew:nmap" = "latest"
+"brew:ollama" = "latest"
+"brew:pandoc" = "latest"
+"brew:poppler" = "latest"
+"brew:potrace" = "latest"
+"brew:pv" = "latest"
+"brew:rclone" = "latest"
+"brew:shellcheck" = "latest"
+"brew:speedtest-cli" = "latest"
+"brew:the_platinum_searcher" = "latest"
+"brew:tmux" = "latest"
+"brew:w3m" = "latest"
+"brew:watch" = "latest"
+"brew:wget" = "latest"
+"brew:yq" = "latest"
+"brew-cask:1password" = "latest"
+"brew-cask:choosy" = "latest"
+"brew-cask:cursor" = "latest"
+"brew-cask:docker-desktop" = "latest"
+"brew-cask:domzilla-caffeine" = "latest"
+"brew-cask:firefox" = "latest"
+"brew-cask:font-atkinson-hyperlegible" = "latest"
+"brew-cask:font-atkinson-hyperlegible-mono" = "latest"
+"brew-cask:font-google-sans-code" = "latest"
+"brew-cask:font-open-sans" = "latest"
+"brew-cask:font-source-code-pro-for-powerline" = "latest"
+"brew-cask:gcloud-cli" = "latest"
+"brew-cask:google-chrome" = "latest"
+"brew-cask:handbrake-app" = "latest"
+"brew-cask:imageoptim" = "latest"
+"brew-cask:latexit" = "latest"
+"brew-cask:microsoft-teams" = "latest"
+"brew-cask:netnewswire" = "latest"
+"brew-cask:nordvpn" = "latest"
+"brew-cask:obsidian" = "latest"
+"brew-cask:orion" = "latest"
+"brew-cask:raycast" = "latest"
+"brew-cask:shortcat" = "latest"
+"brew-cask:signal" = "latest"
+"brew-cask:slack" = "latest"
+"brew-cask:sonos" = "latest"
+"brew-cask:visual-studio-code" = "latest"
+"brew-cask:vlc" = "latest"
+"mas:1569813296" = "latest"                               # 1Password for Safari
+"mas:1432731683" = "latest"                               # Adblock Plus
+"mas:603117688" = "latest"                                # CCMenu
+"mas:682658836" = "latest"                                # GarageBand
+"mas:408981434" = "latest"                                # iMovie
+"mas:409183694" = "latest"                                # Keynote
+"mas:540348655" = "latest"                                # Monosnap
+"mas:409203825" = "latest"                                # Numbers
+"mas:6720708363" = "latest"                               # Obsidian Web Clipper
+"mas:361309726" = "latest"                                # Pages
+"mas:6738342400" = "latest"                               # Tampermonkey
+"mas:1463298887" = "latest"                               # Userscripts
+
 [bootstrap.repos]
 "~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git" }
 "~/.oh-my-zsh/custom/plugins/color-ssh" = { url = "https://github.com/johnsyweb/color-ssh.git" }
@@ -44,7 +123,6 @@ root = "~/src/dotfiles"
 
 [dotfiles]
 "~/.aliases" = {}
-"~/.Brewfile" = {}
 "~/.config/git/ignore" = { source = "~/src/dotfiles/git-global-ignore" }
 "~/.gemrc" = {}
 "~/.gitconfig" = {}
@@ -62,6 +140,7 @@ root = "~/src/dotfiles"
 "~/.zshrc" = {}
 
 "~/.autotest" = { mode = "absent" }
+"~/.Brewfile" = { mode = "absent" }
 "~/.ctags" = { mode = "absent" }
 "~/.emacs.d" = { mode = "absent" }
 "~/.gvimrc" = { mode = "absent" }

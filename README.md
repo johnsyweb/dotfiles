@@ -8,8 +8,10 @@ Setting up
 
 [mise](https://mise.jdx.dev/) deploys everything. Its global configuration
 lives in [`.config/mise/config.toml`](.config/mise/config.toml), which declares
-the tools to install and the [dotfiles](https://mise.jdx.dev/dotfiles.html) to
-link into `~`.
+the tools and
+[packages](https://mise.jdx.dev/bootstrap/packages/index.html) (Homebrew
+formulae, casks and Mac App Store apps) to install, and the
+[dotfiles](https://mise.jdx.dev/dotfiles.html) to link into `~`.
 
 On a new machine, [install mise](https://mise.jdx.dev/installing-mise.html),
 then clone this repository to `~/src/dotfiles`, link `~/.config/mise` to it and
