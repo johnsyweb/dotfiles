@@ -1,5 +1,7 @@
 COMPLETION_WAITING_DOTS="true"
 DISABLE_MAGIC_FUNCTIONS=true
+# mise bootstrap --update keeps ~/.oh-my-zsh current.
+zstyle ':omz:update' mode disabled
 
 plugins=(
     brew
