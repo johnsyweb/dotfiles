@@ -1,0 +1,48 @@
+[tools]
+aube = "latest"
+node = "latest"
+ruby = "4"
+usage = "latest"
+watchexec = "latest"
+
+[settings]
+idiomatic_version_file_enable_tools = ["node"]
+
+[settings.dotfiles]
+root = "~/src/dotfiles"
+
+[dotfiles]
+"~/.aliases" = {}
+"~/.Brewfile" = {}
+"~/.gemrc" = {}
+"~/.gitconfig" = {}
+"~/.htoprc" = {}
+"~/.inputrc" = {}
+"~/.irbrc" = {}
+"~/.oh-my-zsh" = {}
+"~/.pylintrc" = {}
+"~/.rspec" = {}
+"~/.rubocop.yml" = {}
+"~/.signature" = {}
+"~/.tmux.conf" = {}
+"~/.vim" = {}
+"~/.vimrc" = {}
+"~/.zshenv" = {}
+"~/.zshrc" = {}
+
+"~/.autotest" = { mode = "absent" }
+"~/.ctags" = { mode = "absent" }
+"~/.emacs.d" = { mode = "absent" }
+"~/.gvimrc" = { mode = "absent" }
+"~/.run_tags.yml" = { mode = "absent" }
+"~/.screenrc" = { mode = "absent" }
+"~/.spacemacs" = { mode = "absent" }
+"~/.tmux" = { mode = "absent" }
+"~/.tmux-powerlinerc" = { mode = "absent" }
+"~/.tmuxinator" = { mode = "absent" }
+"~/.zshenv.beaujolais" = { mode = "absent" }
+"~/.zshenv.darwin15" = { mode = "absent" }
+"~/.zshenv.darwin16" = { mode = "absent" }
+
+[bootstrap.hooks]
+post-dotfiles = "vim -es -u ~/.vimrc -c Helptags -c q"
