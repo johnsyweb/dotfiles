@@ -50,6 +50,16 @@ autoload -U promptinit
 promptinit
 prompt clint
 
+# clint renders $WINDOW only when the prompt is set up, so rebuild it on change.
+update_aws_window() {
+    local window="${AWS_PROFILE:+${AWS_PROFILE} [${AWS_REGION:-${AWS_DEFAULT_REGION:-No region}}]}"
+    [[ "${window}" == "${WINDOW}" ]] && return
+    WINDOW="${window}"
+    prompt clint
+}
+autoload -Uz add-zsh-hook
+add-zsh-hook precmd update_aws_window
+
 autoload -Uz compinit
 compinit
 eval "$(/opt/homebrew/bin/zsh-patina activate)"
