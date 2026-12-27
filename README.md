@@ -29,7 +29,9 @@ mise bootstrap --update
 To preview changes to the dotfiles alone, run `mise dot apply --dry-run`.
 
 Settings for a single machine belong in `~/.config/mise/config.local.toml`,
-which Git ignores.
+which Git ignores. Likewise, each machine's Git identity, signing key and
+credential helpers belong in `~/.gitconfig.local`, which
+[`.gitconfig`](.gitconfig) includes.
 
 License
 -------
