@@ -178,10 +178,6 @@
 	path = .vim/bundle/elixir-snippets
 	url = https://github.com/carlosgaldino/elixir-snippets
 	ignore = untracked
-[submodule "elixir-ctags"]
-	path = elixir-ctags
-	url = https://github.com/mmorearty/elixir-ctags.git
-	ignore = untracked
 [submodule ".vim/bundle/vim-rspec"]
 	path = .vim/bundle/vim-rspec
 	url = https://github.com/thoughtbot/vim-rspec
