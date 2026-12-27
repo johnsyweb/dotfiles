@@ -70,5 +70,6 @@ License
 -------
 
 Pete's Dotfiles by [Pete Johns](https://www.johnsy.com/) is licensed under a
-[Creative Commons Attribution-ShareAlike 3.0 Unported
-License](https://creativecommons.org/licenses/by-sa/3.0/).
+[Creative Commons Attribution-ShareAlike 4.0 International
+License](https://creativecommons.org/licenses/by-sa/4.0/). See
+[`LICENSE`](LICENSE) for the full text.
