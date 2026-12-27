@@ -110,11 +110,6 @@ set   statusline=[%n]\ %<%f%h%m
 if exists('fugitive#statusline')
     set statusline+=\ %{fugitive#statusline()}
 endif
-set   statusline+=\ %#warningmsg#
-if exists('SyntasticStatuslineFlag')
-    set statusline+=%{SyntasticStatuslineFlag()}
-endif
-set   statusline+=%*
 set   statusline+=\ %r%=%b\ 0x%B\ \ %l,%c%V\ %P
 set   tags+=$WKSPACE/tags,$WKSPACE/src/tags
 set   titlestring=%t%(\ %M%)%(\ (%{expand(\"%:~:.:h\")})%)%(\ %a%)
@@ -135,10 +130,6 @@ let g:xml_syntax_folding = 1
 
 if (&t_Co > 1)
     syntax on
-    if (&t_Co >= 256)
-        let g:solarized_termcolors=256
-    endif
-    let g:solarized_termtrans=1
 endif
 
 if ($OS =~"Windows")
@@ -174,28 +165,7 @@ abbreviate flase    false
 abbreviate teh      the
 abbreviate whre where
 
-let g:rbpt_colorpairs = [
-            \ ['brown',       'RoyalBlue3'],
-            \ ['Darkblue',    'SeaGreen3'],
-            \ ['darkgray',    'DarkOrchid3'],
-            \ ['darkgreen',   'firebrick3'],
-            \ ['darkcyan',    'RoyalBlue3'],
-            \ ['darkred',     'SeaGreen3'],
-            \ ['darkmagenta', 'DarkOrchid3'],
-            \ ['brown',       'firebrick3'],
-            \ ['gray',        'RoyalBlue3'],
-            \ ['black',       'SeaGreen3'],
-            \ ['darkmagenta', 'DarkOrchid3'],
-            \ ['Darkblue',    'firebrick3'],
-            \ ['darkgreen',   'RoyalBlue3'],
-            \ ['darkcyan',    'SeaGreen3'],
-            \ ['darkred',     'DarkOrchid3'],
-            \ ['red',         'firebrick3'],
-            \ ]
-let g:rbpt_max = 16
-let g:rbpt_loadcmd_toggle = 0
-let g:dbext_suppress_version_warning = 1
-call pathogen#infect()
+set packpath^=~/.local/share/vim/site
 
 syntax match Italic /\<paj\>/
 syntax match Smiley /[8:;][-*o][(){}\[\]\/\\|p]/
@@ -220,8 +190,6 @@ endfunction
 
 "   [F1]    :help. Built-in.
 nnoremap <F2> :call ToggleWhitespace()<CR>
-"   [F3]    toggles between (header, ) source and test files.
-nnoremap    <F3> :<C-U>TUT<CR>
 "   [F4]    Go to next quick-fix
 "[Shift-F4] Go to previous quick-fix
 noremap    <F4>   :<C-U>cnext <CR>
@@ -234,7 +202,6 @@ nnoremap    <F6> <Esc>i<CR><Esc>:ri <CR>
 if v:version >= 700
     nnoremap <F7> :<C-U>set spell! spell?<CR>
 endif
-nnoremap <silent> <F8> :TlistToggle<CR>
 
 " Comments are lies (exception that proves the rule).
 nnoremap <Leader>ic :<C-U>highlight! link Comment Ignore<CR>
@@ -244,41 +211,10 @@ nnoremap <Leader>sc :<C-U>highlight! Comment ctermfg=14 guifg=#80a0ff<CR>
 nnoremap <Leader>1 :!git log --reverse -p -S<cword> %<CR>
 inoremap <Leader>k <C-O>D
 
-let g:syntastic_check_on_open=0
-let g:syntastic_error_symbol='X'
-let g:syntastic_warning_symbol='>'
-if has('multi_byte')
-    try
-        let g:syntastic_error_symbol='✗'
-        let g:syntastic_warning_symbol='⚠'
-    catch
-    endtry
-endif
-
-let g:snips_author = 'Pete Johns'
-
 inoremap <Leader>] <Esc>:update<CR>
 nnoremap <Leader>] :update<CR>
 
-if exists('RainbowParenthesesToggle')
-    au VimEnter * RainbowParenthesesToggle
-    au Syntax * RainbowParenthesesLoadRound
-    au Syntax * RainbowParenthesesLoadSquare
-    au Syntax * RainbowParenthesesLoadBraces
-end
-
-let s:clang_library_path='/Library/Developer/CommandLineTools/usr/lib'
-if isdirectory(s:clang_library_path)
-    let g:clang_library_path=s:clang_library_path
-endif
-
 let g:NERDSpaceDelims=1
-
-let g:makeshift_chdir=1
-
-let g:makeshift_systems = {
-    \'meson.build': 'ninja -C build',
-    \}
 
 
 let g:rspec_command = "compiler rspec | set makeprg=zeus | Make rspec {spec}"

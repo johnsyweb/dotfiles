@@ -15,6 +15,8 @@ plugins=(
     vscode
 )
 
+fpath=(${HOME}/.zfunc $fpath)
+
 ZSH=${HOME}/.oh-my-zsh
 source ${ZSH}/oh-my-zsh.sh
 source ${HOME}/.aliases

@@ -3,6 +3,36 @@ Pete's Dotfiles
 
 This is just a selection of my dotfiles. You may find some of them useful but mostly they are here for me.
 
+Setting up
+----------
+
+[mise](https://mise.jdx.dev/) deploys everything. Its global configuration
+lives in [`.config/mise/config.toml`](.config/mise/config.toml), which declares
+the tools to install and the [dotfiles](https://mise.jdx.dev/dotfiles.html) to
+link into `~`.
+
+On a new machine, [install mise](https://mise.jdx.dev/installing-mise.html),
+then clone this repository to `~/src/dotfiles`, link `~/.config/mise` to it and
+apply everything in one step:
+
+```sh
+mise bootstrap --from https://github.com/johnsyweb/dotfiles.git \
+  --from-dir ~/src/dotfiles --config-dir .config/mise
+```
+
+To pull new commits and apply them later:
+
+```sh
+mise bootstrap --update
+```
+
+To preview changes to the dotfiles alone, run `mise dot apply --dry-run`.
+
+Settings for a single machine belong in `~/.config/mise/config.local.toml`,
+which Git ignores. Likewise, each machine's Git identity, signing key and
+credential helpers belong in `~/.gitconfig.local`, which
+[`.gitconfig`](.gitconfig) includes.
+
 License
 -------
 
@@ -18,4 +48,3 @@ If you find this stuff useful, please follow this repository on
 you can contact [johnsyweb](http://johnsy.com/about/) on
 [Twitter](http://twitter.com/johnsyweb/) and
 [GitHub](https://github.com/johnsyweb/).
-
